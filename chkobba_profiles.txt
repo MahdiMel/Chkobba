@@ -1,0 +1,3 @@
+# chkobba profiles v1 : nom<TAB>pseudo<TAB>niveau<TAB>parties<TAB>victoires<TAB>chkobbas<TAB>points
+mahdi	mahdi	4	0	0	0	0
+Raed	Raed	4	0	0	0	0

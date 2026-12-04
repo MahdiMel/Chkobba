@@ -1,0 +1,6 @@
+# Blueprint Render (https://render.com) : "New" > "Blueprint" > choisir le depot GitHub contenant ce projet.
+  - type: web
+    name: chkobba
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz

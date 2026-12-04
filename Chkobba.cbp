@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Chkobba" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Serveur">
+				<Option output="bin/Release/chkobba_server" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+					<Add library="ws2_32" />
+				</Linker>
+				<ExtraCommands>
+					<Add after="cmd /c if exist &quot;$(CODEBLOCKS)\MinGW\bin\libwinpthread-1.dll&quot; copy /Y &quot;$(CODEBLOCKS)\MinGW\bin\libwinpthread-1.dll&quot; &quot;$(TARGET_OUTPUT_DIR)&quot;" />
+				</ExtraCommands>
+			</Target>
+			<Target title="Console">
+				<Option output="bin/Release/chkobba" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+			<Target title="TestRegles">
+				<Option output="bin/Release/test_rules" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+			<Target title="TestReseau">
+				<Option output="bin/Release/test_net" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-std=c++17" />
+			<Add option="-Wall" />
+			<Add option="-Wextra" />
+			<Add option="-pthread" />
+			<Add option="-D_WIN32_WINNT=0x0601" />
+			<Add option="-DWIN32_LEAN_AND_MEAN" />
+			<Add option="-DNOMINMAX" />
+			<Add directory="src" />
+		</Compiler>
+		<Linker>
+			<Add option="-pthread" />
+			<Add option="-static-libgcc" />
+			<Add option="-static-libstdc++" />
+		</Linker>
+		<Unit filename="src/BotPlayer.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/Card.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/Console.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Console" />
+		</Unit>
+		<Unit filename="src/ConsoleObserver.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Console" />
+		</Unit>
+		<Unit filename="src/Deck.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/Game.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/GameSetup.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/HumanPlayer.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Console" />
+		</Unit>
+		<Unit filename="src/Lang.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Console" />
+		</Unit>
+		<Unit filename="src/Lobby.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Console" />
+		</Unit>
+		<Unit filename="src/Player.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/Round.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/Rules.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/Scoring.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/Stats.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Console" />
+		</Unit>
+		<Unit filename="src/Table.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/Team.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/main.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Console" />
+		</Unit>
+		<Unit filename="src/server_main.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+		</Unit>
+		<Unit filename="src/net/Client.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+		</Unit>
+		<Unit filename="src/net/Json.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="TestReseau" />
+		</Unit>
+		<Unit filename="src/net/NetObserver.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+		</Unit>
+		<Unit filename="src/net/OnlineTable.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+		</Unit>
+		<Unit filename="src/net/RemotePlayer.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+		</Unit>
+		<Unit filename="src/net/Server.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+		</Unit>
+		<Unit filename="src/net/WebSocket.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="TestReseau" />
+		</Unit>
+		<Unit filename="src/net/WsCrypto.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Serveur" />
+			<Option target="TestReseau" />
+		</Unit>
+		<Unit filename="tests/test_net.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="TestReseau" />
+		</Unit>
+		<Unit filename="tests/test_rules.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/PlayerProfile.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/ProfileManager.cpp">
+			<Option compilerVar="CPP" />
+			<Option target="Console" />
+			<Option target="TestRegles" />
+		</Unit>
+		<Unit filename="src/Card.h" />
+		<Unit filename="src/Deck.h" />
+		<Unit filename="src/Table.h" />
+		<Unit filename="src/Rules.h" />
+		<Unit filename="src/Team.h" />
+		<Unit filename="src/Scoring.h" />
+		<Unit filename="src/Player.h" />
+		<Unit filename="src/BotPlayer.h" />
+		<Unit filename="src/Round.h" />
+		<Unit filename="src/Game.h" />
+		<Unit filename="src/GameSetup.h" />
+		<Unit filename="src/GameObserver.h" />
+		<Unit filename="src/Move.h" />
+		<Unit filename="src/HumanPlayer.h" />
+		<Unit filename="src/ConsoleObserver.h" />
+		<Unit filename="src/Lobby.h" />
+		<Unit filename="src/Console.h" />
+		<Unit filename="src/Lang.h" />
+		<Unit filename="src/Stats.h" />
+		<Unit filename="src/PlayerProfile.h" />
+		<Unit filename="src/ProfileManager.h" />
+		<Unit filename="src/net/Json.h" />
+		<Unit filename="src/net/WsCrypto.h" />
+		<Unit filename="src/net/WebSocket.h" />
+		<Unit filename="src/net/Client.h" />
+		<Unit filename="src/net/RemotePlayer.h" />
+		<Unit filename="src/net/OnlineTable.h" />
+		<Unit filename="src/net/NetObserver.h" />
+		<Unit filename="src/net/Server.h" />
+		<Unit filename="src/net/Protocol.h" />
+		<Unit filename="src/net/Sock.h" />
+		<Unit filename="web/index.html" />
+		<Unit filename="web/app.js" />
+		<Unit filename="web/i18n.js" />
+		<Unit filename="web/style.css" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>

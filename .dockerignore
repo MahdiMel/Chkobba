@@ -1,0 +1,8 @@
+build
+bin
+obj
+tests
+deploy
+*.zip
+.git
+chkobba_stats.txt

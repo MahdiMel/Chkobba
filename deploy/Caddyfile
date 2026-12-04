@@ -1,0 +1,5 @@
+# HTTPS automatique (certificat Let's Encrypt) devant le serveur : remplacez par VOTRE nom de domaine.
+# Les WebSocket sont geres automatiquement par Caddy.
+chkobba.exemple.com {
+    reverse_proxy localhost:8080
+}

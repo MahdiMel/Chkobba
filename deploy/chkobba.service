@@ -1,0 +1,17 @@
+# Service systemd (Ubuntu/Debian) : demarre le serveur au boot et le relance s'il plante.
+# Installation : voir HEBERGEMENT.md (copier dans /etc/systemd/system/, adapter User et chemins).
+[Unit]
+Description=Chkobba (serveur de jeu en ligne)
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/opt/chkobba
+Environment=PORT=8080
+ExecStart=/opt/chkobba/build/chkobba_server --bind 0.0.0.0 --web /opt/chkobba/web
+Restart=always
+RestartSec=2
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

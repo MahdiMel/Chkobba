@@ -1,0 +1,67 @@
+CHKOBBA - GUIDE WINDOWS (Code::Blocks)
+======================================
+ETAPE 1 - Installer Code::Blocks (une seule fois)
+--------------------------------------------------------------------
+1. Allez sur  https://www.codeblocks.org/downloads/binaries/  puis "Windows".
+2. Telechargez le fichier qui contient "mingw" dans son nom :
+        codeblocks-20.03mingw-setup.exe
+   ATTENTION : la version SANS "mingw" n'a pas de compilateur et le jeu ne se compilera pas.
+3. Installez-le (Suivant, Suivant...).
+
+--------------------------------------------------------------------
+ETAPE 2 - Compiler le jeu (une seule fois)
+--------------------------------------------------------------------
+1. Decompressez le fichier zip dans un dossier simple, par exemple  C:\Chkobba
+   (pas dans "Program Files"). Gardez les dossiers "src" et "web" a cote de Chkobba.cbp.
+2. Double-cliquez sur  Chkobba.cbp  (il s'ouvre dans Code::Blocks).
+3. En haut de la fenetre, dans la liste des cibles, choisissez :  Serveur
+4. Menu  Build > Build   (ou Ctrl+F9).
+   En bas, il doit s'afficher "0 error(s)".  Le programme est cree dans  bin\Release\.
+
+Les autres cibles de la liste :
+   Console     = le jeu dans une fenetre noire (sans navigateur, sans ligne en ligne)
+   TestRegles / TestReseau = tests automatiques
+
+--------------------------------------------------------------------
+ETAPE 3 - Jouer
+--------------------------------------------------------------------
+Double-cliquez sur  JOUER.bat.
+Une fenetre noire (le serveur) s'ouvre et le jeu s'ouvre dans votre navigateur.
+(Windows peut demander l'autorisation du pare-feu : cliquez "Autoriser l'acces".)
+
+ - Seul(e) : cliquez sur "Entrainement" (contre l'ordinateur).
+ - Cliquez une carte puis le bouton jaune ("Poser" ou "Prendre"). Double-clic = jouer directement.
+ - Pour arreter : fermez la fenetre noire.
+
+--------------------------------------------------------------------
+Une seule fois : double-cliquez sur  Installer_raccourci.vbs.
+Un raccourci "Chkobba" (avec son icone) apparait sur le Bureau.
+
+Ensuite, pour jouer : double-clic sur le raccourci "Chkobba".
+ - Le jeu s'ouvre dans sa propre fenetre (Edge ou Chrome en mode application : pas de barre d'adresse, pas d'onglets).
+ - Aucune fenetre noire : le serveur tourne cache.
+ - Quand vous FERMEZ la fenetre du jeu, le serveur s'arrete tout seul environ 15 secondes plus tard.
+ (Fichiers utilises : Lancer_Chkobba.vbs -> Chkobba.bat. Ne les deplacez pas hors du dossier du jeu.)
+
+ Si rien ne s'ouvre : ouvrez le journal  %TEMP%\chkobba_server.log  (tapez %TEMP% dans l'Explorateur) ;
+ pour tout arreter de force : Gestionnaire des taches > chkobba_server.exe > Fin de tache.
+ Pour JOUER AVEC DES AMIS PAR INTERNET : lancez d'abord PARTAGER.bat (voir etape 4), puis ouvrez le raccourci.
+
+--------------------------------------------------------------------
+ETAPE 4 - Jouer avec des amis
+--------------------------------------------------------------------
+A) Amis chez vous, sur le meme Wi-Fi
+   La fenetre noire affiche une ligne "Amis sur le meme Wi-Fi : http://192.168.x.x:8080".
+   Vos amis tapent cette adresse dans leur navigateur (PC ou telephone).
+
+B) Amis n'importe ou dans le monde  ->  un LIEN a leur envoyer
+  *
+   Pour inviter quelqu'un a VOTRE table :
+   - Ouvrez le jeu avec le lien (pas avec localhost), cliquez "Creer une table privee",
+     puis "Copier le lien d'invitation" et envoyez-le.
+   - Votre ami clique sur le lien, tape son nom, et il est a votre table. Rien d'autre.
+
+   A savoir : votre PC doit rester allume avec les 2 fenetres ouvertes (serveur + tunnel),
+   et le lien change a chaque fois que vous relancez PARTAGER.bat.
+
+--------------------------------------------------------------------

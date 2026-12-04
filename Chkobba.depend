@@ -1,0 +1,289 @@
+# depslib dependency file v1.0
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\botplayer.cpp
+	"BotPlayer.h"
+	<algorithm>
+	<cmath>
+	<random>
+	"Deck.h"
+	"Rules.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\botplayer.h
+	"Player.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\player.h
+	<memory>
+	<string>
+	<vector>
+	"Card.h"
+	"Move.h"
+	"Table.h"
+	"Team.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\card.h
+	<iosfwd>
+	<string>
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\move.h
+	<vector>
+	"Card.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\table.h
+	<vector>
+	"Card.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\team.h
+	<iosfwd>
+	<string>
+	<vector>
+	"Card.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\deck.h
+	<random>
+	<vector>
+	"Card.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\rules.h
+	<vector>
+	"Card.h"
+	"Table.h"
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\card.cpp
+	"Card.h"
+	<ostream>
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\deck.cpp
+	"Deck.h"
+	<algorithm>
+	<chrono>
+	<cstdint>
+	<stdexcept>
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\game.cpp
+	"Game.h"
+	<algorithm>
+	<random>
+	"Deck.h"
+	"Round.h"
+	"Scoring.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\game.h
+	<vector>
+	"GameObserver.h"
+	"Player.h"
+	"Team.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\gameobserver.h
+	<array>
+	<vector>
+	"Card.h"
+	"Move.h"
+	"Player.h"
+	"Scoring.h"
+	"Table.h"
+	"Team.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\scoring.h
+	<array>
+	"Team.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\round.h
+	<vector>
+	"Deck.h"
+	"GameObserver.h"
+	"Player.h"
+	"Table.h"
+	"Team.h"
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\gamesetup.cpp
+	"GameSetup.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\gamesetup.h
+	<vector>
+	"BotPlayer.h"
+	"Player.h"
+	"Team.h"
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\client.cpp
+	"Client.h"
+	<chrono>
+	"WebSocket.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\client.h
+	<atomic>
+	<memory>
+	<mutex>
+	<string>
+	"Json.h"
+	"Sock.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\json.h
+	<string>
+	<utility>
+	<vector>
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\sock.h
+	<winsock2.h>
+	<ws2tcpip.h>
+	<arpa/inet.h>
+	<fcntl.h>
+	<netinet/in.h>
+	<netinet/tcp.h>
+	<poll.h>
+	<signal.h>
+	<sys/socket.h>
+	<unistd.h>
+	<cerrno>
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\websocket.h
+	<string>
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\json.cpp
+	"Json.h"
+	<cmath>
+	<cstdio>
+	<cstdlib>
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\netobserver.cpp
+	"NetObserver.h"
+	<chrono>
+	<cstdlib>
+	<thread>
+	"Protocol.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\netobserver.h
+	"../GameObserver.h"
+	"OnlineTable.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\onlinetable.h
+	<atomic>
+	<chrono>
+	<memory>
+	<mutex>
+	<string>
+	<thread>
+	<vector>
+	"../BotPlayer.h"
+	"Client.h"
+	"RemotePlayer.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\remoteplayer.h
+	<atomic>
+	<condition_variable>
+	<memory>
+	<mutex>
+	<optional>
+	"../BotPlayer.h"
+	"../Player.h"
+	"../Rules.h"
+	"Client.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\protocol.h
+	<vector>
+	"../Card.h"
+	"Json.h"
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\onlinetable.cpp
+	"OnlineTable.h"
+	<algorithm>
+	"../Game.h"
+	"../GameSetup.h"
+	"NetObserver.h"
+	"Protocol.h"
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\remoteplayer.cpp
+	"RemotePlayer.h"
+	<chrono>
+	"../GameObserver.h"
+	"Protocol.h"
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\server.cpp
+	"Server.h"
+	<algorithm>
+	<cctype>
+	<chrono>
+	<cstring>
+	<fstream>
+	<iostream>
+	<sstream>
+	"../Deck.h"
+	"WebSocket.h"
+	"WsCrypto.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\server.h
+	<atomic>
+	<chrono>
+	<functional>
+	<map>
+	<memory>
+	<string>
+	<vector>
+	"Client.h"
+	"Json.h"
+	"OnlineTable.h"
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\wscrypto.h
+	<string>
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\websocket.cpp
+	"WebSocket.h"
+	<cstdint>
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\net\wscrypto.cpp
+	"WsCrypto.h"
+	<cstdint>
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\player.cpp
+	"Player.h"
+	<algorithm>
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\round.cpp
+	"Round.h"
+	"Rules.h"
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\rules.cpp
+	"Rules.h"
+	<algorithm>
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\scoring.cpp
+	"Scoring.h"
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\server_main.cpp
+	<csignal>
+	<cstdlib>
+	<fstream>
+	<iostream>
+	<string>
+	<vector>
+	"net/Server.h"
+	"net/Sock.h"
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\table.cpp
+	"Table.h"
+	<algorithm>
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\team.cpp
+	"Team.h"
+	<algorithm>
+	<ostream>
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\playerprofile.cpp
+	"PlayerProfile.h"
+	<algorithm>
+	<ostream>
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\playerprofile.h
+	<iosfwd>
+	<string>
+
+1796416238 source:c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\profilemanager.cpp
+	"ProfileManager.h"
+	<fstream>
+	<iostream>
+	<sstream>
+
+1796416238 c:\users\mehdi\downloads\chkobba-windows (1)\chkobba\src\profilemanager.h
+	<iosfwd>
+	<string>
+	<vector>
+	"PlayerProfile.h"
+
